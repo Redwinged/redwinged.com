@@ -66,7 +66,7 @@ img { max-width: 100%; height: auto; }
 .plate.evenglade { --accent: var(--sage); }
 .plate.evenglade .status { color: #4E6345; background: #E6EBDF; border-color: #C9D3BF; }
 .plate.coming { --accent: var(--rule); }
-.plate.coming .icon { border: 1.5px dashed var(--faint); background: transparent; }
+.plate.coming span.icon { border: 1.5px dashed var(--faint); background: transparent; }
 .plate.coming h3 { color: var(--soft); }
 .plate.coming .status { color: var(--faint); }
 .plate .body { grid-column: 2; }
